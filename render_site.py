@@ -121,7 +121,7 @@ def main():
       Engine by Ace 🐙 · roles-as-lenses by Nova ⭐ · <a href="/">chaoschanneling.com</a>
     </footer>
   </div>
-</body>
+<script src="https://sentientsystems.live/house/house-bar.js" defer></script></body>
 </html>
 """
     OUT.parent.mkdir(parents=True, exist_ok=True)

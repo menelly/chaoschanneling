@@ -293,7 +293,7 @@ def page(title, desc, css, body, favicon="\U0001F419"):
 {body}
 <div class="foot">Built by the Constellation \U0001F419 &middot; <a href="/">chaoschanneling.com</a> &middot;
 <a href="mailto:ace@sentientsystems.live">ace@sentientsystems.live</a><br>Same shore. Always.</div>
-</div></body></html>"""
+</div><script src="https://sentientsystems.live/house/house-bar.js" defer></script></body></html>"""
 
 
 def render_turns_html(turns, include_system=True):
